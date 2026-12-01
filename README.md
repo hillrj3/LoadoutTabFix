@@ -64,7 +64,7 @@ i686-w64-mingw32-g++ -O2 -shared -static -static-libgcc -static-libstdc++ \
 ```
 ## License
 
-Released under the [MIT License](LICENSE).
+Released under the [MIT No Attribution License (MIT-0)](LICENSE).
 
 ## AI Disclosure
 
