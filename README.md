@@ -64,7 +64,7 @@ i686-w64-mingw32-g++ -O2 -shared -static -static-libgcc -static-libstdc++ \
 ```
 ## License
 
-Released under the [MIT License](LICENSE): do whatever you like with it, as long as the license notice stays with copies. This covers the plugin, its source and the docs. It doesn't cover the game screenshots in `docs/img/` (Rockstar Games' content) or the REAL Rating graphic, which keeps its own license below.
+Released under the [MIT License](LICENSE).
 
 ## AI Disclosure
 
