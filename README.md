@@ -62,6 +62,10 @@ The game's one-time help prompt early in TLAD still says Tab. Changing it would 
 i686-w64-mingw32-g++ -O2 -shared -static -static-libgcc -static-libstdc++ \
   -o LoadoutTabFix.asi src/LoadoutTabFix.cpp -ldinput8 -ldxguid -Wl,--kill-at
 ```
+## License
+
+Released under the [MIT License](LICENSE): do whatever you like with it, as long as the license notice stays with copies. This covers the plugin, its source and the docs. It doesn't cover the game screenshots in `docs/img/` (Rockstar Games' content) or the REAL Rating graphic, which keeps its own license below.
+
 ## AI Disclosure
 
 <img width="120" align="right" alt="REAL Rating 5: Full AI" src="docs/img/real-rating-5.png" />
